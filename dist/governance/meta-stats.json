@@ -2,159 +2,159 @@
   "bots": {
     "organism-alpha-bot": {
       "blocked": 0,
-      "allowed": 1665,
-      "escalated": 1664,
-      "rules_triggered": 3328
+      "allowed": 1666,
+      "escalated": 1665,
+      "rules_triggered": 3330
     },
     "organism-build-bot": {
       "blocked": 0,
-      "allowed": 1665,
+      "allowed": 1666,
       "escalated": 0,
       "rules_triggered": 0
     },
     "organism-cloud-bot": {
       "blocked": 0,
-      "allowed": 1665,
+      "allowed": 1666,
       "escalated": 0,
       "rules_triggered": 0
     },
     "organism-crawler-bot": {
       "blocked": 0,
-      "allowed": 1665,
+      "allowed": 1666,
       "escalated": 0,
       "rules_triggered": 0
     },
     "organism-cyber-bot": {
       "blocked": 0,
-      "allowed": 1665,
+      "allowed": 1666,
       "escalated": 0,
-      "rules_triggered": 1664
+      "rules_triggered": 1665
     },
     "organism-deploy-bot": {
       "blocked": 0,
-      "allowed": 1665,
+      "allowed": 1666,
       "escalated": 0,
       "rules_triggered": 0
     },
     "organism-deps-bot": {
       "blocked": 0,
-      "allowed": 1665,
+      "allowed": 1666,
       "escalated": 0,
       "rules_triggered": 0
     },
     "organism-docs-bot": {
       "blocked": 0,
-      "allowed": 1665,
+      "allowed": 1666,
       "escalated": 0,
       "rules_triggered": 0
     },
     "organism-economy-bot": {
       "blocked": 0,
-      "allowed": 1665,
+      "allowed": 1666,
       "escalated": 0,
       "rules_triggered": 0
     },
     "organism-governance-bot": {
       "blocked": 0,
-      "allowed": 1665,
+      "allowed": 1666,
       "escalated": 0,
       "rules_triggered": 0
     },
     "organism-intel-bot": {
       "blocked": 0,
-      "allowed": 1665,
+      "allowed": 1666,
       "escalated": 0,
       "rules_triggered": 0
     },
     "organism-learning-bot": {
       "blocked": 0,
-      "allowed": 1665,
+      "allowed": 1666,
       "escalated": 0,
       "rules_triggered": 0
     },
     "organism-neural-bot": {
       "blocked": 0,
-      "allowed": 1665,
+      "allowed": 1666,
       "escalated": 0,
       "rules_triggered": 0
     },
     "organism-protocol-bot": {
       "blocked": 0,
-      "allowed": 1665,
+      "allowed": 1666,
       "escalated": 0,
       "rules_triggered": 0
     },
     "organism-release-bot": {
       "blocked": 1,
-      "allowed": 1666,
+      "allowed": 1667,
       "escalated": 0,
       "rules_triggered": 3
     },
     "organism-runtime-bot": {
       "blocked": 0,
-      "allowed": 1665,
+      "allowed": 1666,
       "escalated": 0,
       "rules_triggered": 0
     },
     "organism-sandcastle-bot": {
       "blocked": 0,
-      "allowed": 1665,
+      "allowed": 1666,
       "escalated": 0,
       "rules_triggered": 0
     },
     "organism-sdk-bot": {
       "blocked": 0,
-      "allowed": 1665,
+      "allowed": 1666,
       "escalated": 0,
       "rules_triggered": 0
     },
     "organism-sentinel-bot": {
       "blocked": 0,
-      "allowed": 1665,
+      "allowed": 1666,
       "escalated": 1,
       "rules_triggered": 3
     },
     "organism-test-bot": {
       "blocked": 0,
-      "allowed": 1665,
+      "allowed": 1666,
       "escalated": 0,
       "rules_triggered": 0
     },
     "organism-visual-bot": {
       "blocked": 0,
-      "allowed": 1665,
+      "allowed": 1666,
       "escalated": 0,
       "rules_triggered": 0
     },
     "atlas://protocol/geometry-lock": {
       "blocked": 0,
-      "allowed": 1661,
+      "allowed": 1662,
       "escalated": 0,
       "rules_triggered": 0
     },
     "atlas://deployment/marketplace-sdk": {
       "blocked": 0,
-      "allowed": 1564,
+      "allowed": 1565,
       "escalated": 0,
       "rules_triggered": 0
     },
     "atlas://deployment/twin-alpha": {
       "blocked": 0,
-      "allowed": 1564,
+      "allowed": 1565,
       "escalated": 0,
       "rules_triggered": 0
     }
   },
   "rules": {
     "WARN_HIGH_THREAT_SCORE": {
-      "triggered": 1665,
+      "triggered": 1666,
       "entities": [
         "organism-sentinel-bot",
         "organism-cyber-bot"
       ]
     },
     "ESCALATE_MULTIPLE_BOT_FAILURES": {
-      "triggered": 3330,
+      "triggered": 3332,
       "entities": [
         "organism-sentinel-bot",
         "organism-alpha-bot"
@@ -173,128 +173,8 @@
       ]
     }
   },
-  "cycles": 39756,
+  "cycles": 39780,
   "fleet_health": [
-    {
-      "ts": 1797422651095,
-      "status": "green",
-      "risk": 0.2484
-    },
-    {
-      "ts": 1797422651095,
-      "status": "green",
-      "risk": 0.2484
-    },
-    {
-      "ts": 1797422651096,
-      "status": "green",
-      "risk": 0.2484
-    },
-    {
-      "ts": 1797422651096,
-      "status": "green",
-      "risk": 0.2484
-    },
-    {
-      "ts": 1797433361838,
-      "status": "green",
-      "risk": 0.2484
-    },
-    {
-      "ts": 1797433361839,
-      "status": "green",
-      "risk": 0.2484
-    },
-    {
-      "ts": 1797433361840,
-      "status": "green",
-      "risk": 0.2484
-    },
-    {
-      "ts": 1797433361841,
-      "status": "green",
-      "risk": 0.2484
-    },
-    {
-      "ts": 1797433361842,
-      "status": "green",
-      "risk": 0.2484
-    },
-    {
-      "ts": 1797433361842,
-      "status": "green",
-      "risk": 0.2484
-    },
-    {
-      "ts": 1797433361843,
-      "status": "green",
-      "risk": 0.2484
-    },
-    {
-      "ts": 1797433361843,
-      "status": "green",
-      "risk": 0.2484
-    },
-    {
-      "ts": 1797433361844,
-      "status": "green",
-      "risk": 0.2484
-    },
-    {
-      "ts": 1797433361845,
-      "status": "green",
-      "risk": 0.2484
-    },
-    {
-      "ts": 1797433361845,
-      "status": "green",
-      "risk": 0.2484
-    },
-    {
-      "ts": 1797433361846,
-      "status": "green",
-      "risk": 0.2484
-    },
-    {
-      "ts": 1797433361846,
-      "status": "green",
-      "risk": 0.2484
-    },
-    {
-      "ts": 1797433361847,
-      "status": "green",
-      "risk": 0.2484
-    },
-    {
-      "ts": 1797433361848,
-      "status": "green",
-      "risk": 0.2484
-    },
-    {
-      "ts": 1797433361848,
-      "status": "green",
-      "risk": 0.2484
-    },
-    {
-      "ts": 1797433361849,
-      "status": "green",
-      "risk": 0.2484
-    },
-    {
-      "ts": 1797433361849,
-      "status": "green",
-      "risk": 0.2484
-    },
-    {
-      "ts": 1797433361850,
-      "status": "green",
-      "risk": 0.2484
-    },
-    {
-      "ts": 1797433361851,
-      "status": "green",
-      "risk": 0.2484
-    },
     {
       "ts": 1797433361851,
       "status": "green",
@@ -674,7 +554,127 @@
       "ts": 1797465979219,
       "status": "green",
       "risk": 0.2517
+    },
+    {
+      "ts": 1797476580280,
+      "status": "green",
+      "risk": 0.2517
+    },
+    {
+      "ts": 1797476580280,
+      "status": "green",
+      "risk": 0.2517
+    },
+    {
+      "ts": 1797476580290,
+      "status": "green",
+      "risk": 0.2517
+    },
+    {
+      "ts": 1797476580290,
+      "status": "green",
+      "risk": 0.2517
+    },
+    {
+      "ts": 1797476580291,
+      "status": "green",
+      "risk": 0.2517
+    },
+    {
+      "ts": 1797476580291,
+      "status": "green",
+      "risk": 0.2517
+    },
+    {
+      "ts": 1797476580292,
+      "status": "green",
+      "risk": 0.2517
+    },
+    {
+      "ts": 1797476580293,
+      "status": "green",
+      "risk": 0.2517
+    },
+    {
+      "ts": 1797476580298,
+      "status": "green",
+      "risk": 0.2517
+    },
+    {
+      "ts": 1797476580299,
+      "status": "green",
+      "risk": 0.2517
+    },
+    {
+      "ts": 1797476580300,
+      "status": "green",
+      "risk": 0.2517
+    },
+    {
+      "ts": 1797476580300,
+      "status": "green",
+      "risk": 0.2517
+    },
+    {
+      "ts": 1797476580301,
+      "status": "green",
+      "risk": 0.2517
+    },
+    {
+      "ts": 1797476580302,
+      "status": "green",
+      "risk": 0.2517
+    },
+    {
+      "ts": 1797476580302,
+      "status": "green",
+      "risk": 0.2517
+    },
+    {
+      "ts": 1797476580303,
+      "status": "green",
+      "risk": 0.2517
+    },
+    {
+      "ts": 1797476580303,
+      "status": "green",
+      "risk": 0.2517
+    },
+    {
+      "ts": 1797476580304,
+      "status": "green",
+      "risk": 0.2517
+    },
+    {
+      "ts": 1797476580305,
+      "status": "green",
+      "risk": 0.2517
+    },
+    {
+      "ts": 1797476580305,
+      "status": "green",
+      "risk": 0.2517
+    },
+    {
+      "ts": 1797476580306,
+      "status": "green",
+      "risk": 0.2517
+    },
+    {
+      "ts": 1797476580306,
+      "status": "green",
+      "risk": 0.2517
+    },
+    {
+      "ts": 1797476580307,
+      "status": "green",
+      "risk": 0.2517
+    },
+    {
+      "ts": 1797476580307,
+      "status": "green",
+      "risk": 0.2517
     }
   ],
-  "last_cycle_at": "2026-12-17T00:06:19.219Z"
+  "last_cycle_at": "2026-12-17T03:03:00.307Z"
 }
